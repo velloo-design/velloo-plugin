@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "velloo",
+  "version": "0.11.0",
+  "description": "Design UI with your coding agent on Velloo, a local canvas built from your app's own components: skills, commands and the Velloo MCP server.",
+  "author": {
+    "name": "Velloo",
+    "url": "https://velloo.design"
+  },
+  "homepage": "https://velloo.design",
+  "repository": "https://github.com/velloo-design/velloo-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "design",
+    "ui",
+    "canvas",
+    "mcp",
+    "shadcn",
+    "tailwind",
+    "mui",
+    "design-system"
+  ],
+  "displayName": "Velloo",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Set Velloo up for this app",
+    "Explore three directions for the settings page on the Velloo canvas",
+    "Implement the design I chose in Velloo"
+  ]
+}

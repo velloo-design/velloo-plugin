@@ -1,0 +1,16 @@
+{
+  "name": "velloo-plugin",
+  "owner": {
+    "name": "Velloo",
+    "url": "https://velloo.design"
+  },
+  "description": "The Velloo design canvas for your coding agent.",
+  "plugins": [
+    {
+      "name": "velloo",
+      "source": "./",
+      "description": "Design UI with your coding agent on Velloo, a local canvas built from your app's own components: skills, commands and the Velloo MCP server.",
+      "version": "0.11.0"
+    }
+  ]
+}

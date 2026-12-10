@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "velloo": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "velloo@0.11.0",
+        "mcp"
+      ]
+    }
+  }
+}

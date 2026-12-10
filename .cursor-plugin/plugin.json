@@ -1,0 +1,22 @@
+{
+  "name": "velloo",
+  "version": "0.11.0",
+  "description": "Design UI with your coding agent on Velloo, a local canvas built from your app's own components: skills, commands and the Velloo MCP server.",
+  "author": {
+    "name": "Velloo"
+  },
+  "homepage": "https://velloo.design",
+  "repository": "https://github.com/velloo-design/velloo-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "design",
+    "ui",
+    "canvas",
+    "mcp",
+    "shadcn",
+    "tailwind",
+    "mui",
+    "design-system"
+  ],
+  "logo": "assets/logo.svg"
+}
