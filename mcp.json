@@ -6,7 +6,9 @@
       "command": "npx",
       "args": [
         "-y",
-        "velloo@0.11.0",
+        "--fetch-retry-mintimeout=500",
+        "--fetch-retry-maxtimeout=2000",
+        "velloo@0.11.0 - 0.11.1",
         "mcp"
       ]
     }
